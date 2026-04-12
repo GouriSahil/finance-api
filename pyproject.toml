@@ -1,0 +1,15 @@
+[project]
+name = "financeapp"
+version = "0.1.0"
+description = "REST API for a finance dashboard system with JWT authentication, role-based access control, and analytics endpoints. Built with FastAPI, SQLAlchemy, and SQLite."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bcrypt==4.0.1",
+    "fastapi[standard]>=0.135.3",
+    "passlib[bcrypt]>=1.7.4",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.2",
+    "python-jose>=3.5.0",
+    "sqlalchemy>=2.0.48",
+]
